@@ -36,7 +36,7 @@ author-site2/
 ├── sjlee-cv.html                    약력(기존 게시본)
 ├── sjlee-paper.pdf                  논문 목록(약력 페이지에서 연결, 기존 게시본)
 └── books/
-    ├── vector-matrix/               이공계 학생을 위한 벡터와 행렬 (교우사, 2020)
+    ├── vector-matrix/               이공계 학생을 위한 벡터와 행렬 (교우, 2020)
     │   ├── index.html               저서 페이지: 소개·차례 / 정오표(48건) / 오류 신고 / 동영상 강의
     │   ├── js/book.js               수식 표시(KaTeX), 정오표 찾기, 신고 메일 버튼
     │   └── images/cover-2020.jpg
@@ -45,10 +45,10 @@ author-site2/
     │   └── files/data/*.xlsx        응용문제 행렬 엑셀 8개 (이 책의 문제 번호)
     ├── set-theory/
     │   ├── index.html               저서 페이지: 정오표(판별 PDF) / 오류 신고 / 동영상 강의
-    │   └── images/cover-4ed.jpg     집합과 논리 제4판(교우사, 2023) 표지, 교보문고 상품 이미지
+    │   └── images/cover-4ed.jpg     집합과 논리 제4판(교우, 2023) 표지, 교보문고 상품 이미지
     └── topology/
         ├── index.html               저서 페이지: 정오표(판별 PDF) / 오류 신고 / 동영상 강의
-        └── images/cover-6ed.jpg, cover-6ed.pdf  위상수학의 기초 제6판(교우사, 2022) 표지(저자 제공 PDF와 웹용 JPG)
+        └── images/cover-6ed.jpg, cover-6ed.pdf  위상수학의 기초 제6판(교우, 2022) 표지(저자 제공 PDF와 웹용 JPG)
 
 정오표 PDF는 관리하기 쉽도록 모두 최상위 폴더에 두고, 이름은 기존 홈페이지와 같게 맞췄습니다.
 첫 화면과 저서 페이지는 모두 이 최상위 파일을 가리킵니다(저서 페이지에서는 `../../파일이름`).
