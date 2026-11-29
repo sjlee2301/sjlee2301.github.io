@@ -175,7 +175,8 @@ table.errata { width: 100%; border-collapse: collapse; font-size: .95rem; }
   .wrap { padding: 0 16px; }
   .header-inner { flex-direction: column; align-items: stretch; gap: 4px; padding-top: 14px; }
   .nav { margin: 0 -16px; padding: 2px 10px 14px; }
-  .nav a { padding: 5px 10px; }
+  .nav a { padding: 5px 10px; font-size: 1.02rem; }
+  .brand { font-size: 1.28rem; }
   html { scroll-padding-top: 150px; }
   .home-hero { padding: 10px 0 6px; }
   .home-hero .title { font-size: 1.9rem; }
