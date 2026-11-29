@@ -44,10 +44,10 @@ hr.rule { border: 0; border-top: 1px solid var(--slate-line); margin: 0; }
 .nav a:hover, .nav a.active, .nav a[aria-current="page"] { background: rgba(255,255,255,.12); color: var(--gold); }
 
 /* ---------- 홈: 첫 화면 (기존 가운데 정렬 제목 블록) ---------- */
-.home-hero { text-align: center; padding: 48px 0 36px; }
-.home-hero .title { font-family: var(--serif-en); font-style: italic; font-weight: 700; font-size: 2.6rem; color: var(--gold); margin: 0 0 .5em; }
+.home-hero { text-align: center; padding: 22px 0 16px; line-height: 1.55; }
+.home-hero .title { font-family: var(--serif-en); font-style: italic; font-weight: 700; font-size: 2.4rem; color: var(--gold); margin: 0 0 .2em; }
 .home-hero .name { font-size: 1.7rem; font-weight: 700; color: var(--gold); margin: 0; }
-.home-hero p { margin: .2em 0; color: var(--gold); }
+.home-hero p { margin: .1em 0; color: var(--gold); }
 .home-hero .contact a { color: var(--gold); }
 
 /* ---------- 홈: 링크 목록 (기존 항목 구성 유지, 카드로 정리) ---------- */
@@ -173,10 +173,11 @@ table.errata { width: 100%; border-collapse: collapse; font-size: .95rem; }
 @media (max-width: 640px) {
   body { font-size: 15.5px; }
   .wrap { padding: 0 16px; }
-  .header-inner { flex-direction: column; align-items: stretch; gap: 0; padding-top: 3px; }
-  .nav { margin: 0 -16px; padding: 0 10px 3px; }
-  html { scroll-padding-top: 115px; }
-  .home-hero { padding: 32px 0 24px; }
+  .header-inner { flex-direction: column; align-items: stretch; gap: 4px; padding-top: 14px; }
+  .nav { margin: 0 -16px; padding: 2px 10px 14px; }
+  .nav a { padding: 5px 10px; }
+  html { scroll-padding-top: 150px; }
+  .home-hero { padding: 10px 0 6px; }
   .home-hero .title { font-size: 1.9rem; }
   .link-groups { grid-template-columns: 1fr; }
   .book-hero { grid-template-columns: 1fr; gap: 20px; }
@@ -195,4 +196,36 @@ table.errata { width: 100%; border-collapse: collapse; font-size: .95rem; }
 
   .steps li { grid-template-columns: 26px 1fr; }
   .steps li span { grid-column: 2; }
+}
+
+/* 약력 페이지 */
+.cv-head { padding-top: 14px; padding-bottom: 22px; }
+.cv-head h1 { font-size: 1.9rem; color: var(--gold); margin: 0; }
+.cv-head .role { color: var(--gold); margin: .1em 0 .5em; font-weight: 700; }
+.cv-head .addr { color: var(--muted); margin: 0; font-size: .95rem; }
+.cv-head .addr a { color: var(--white); }
+.cv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
+.cv-block h2 { margin-top: 0; }
+.cv-row { display: grid; grid-template-columns: 10.5em 1fr; gap: 12px; padding: 6px 0; border-bottom: 1px dashed var(--slate-line); }
+.cv-row .when { color: var(--gold); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cv-roles { display: grid; gap: 10px; margin-top: 14px; }
+.cv-roles ul { margin: 0; padding: 10px 14px 10px 30px; background: rgba(255,255,255,.06); border-radius: var(--radius); }
+.cv-books { columns: 2; column-gap: 24px; margin: 0; padding-left: 1.2em; }
+.cv-books li { break-inside: avoid; }
+.cv-papers { padding-left: 2.2em; font-size: .92rem; line-height: 1.6; }
+.cv-papers li { padding: 4px 0; }
+.cv-papers li::marker { color: var(--gold); }
+.cv-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.cv-links a { display: block; text-decoration: none; background: rgba(255,255,255,.07); border: 1px solid var(--slate-line); border-radius: var(--radius); padding: 10px 14px; }
+.cv-links a:hover { border-color: var(--gold); }
+.cv-links b { display: block; color: var(--gold); }
+.cv-links span { color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .cv-grid { grid-template-columns: 1fr; }
+  .cv-links { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+  .cv-row { grid-template-columns: 1fr; gap: 0; }
+  .cv-books { columns: 1; }
+  .cv-links { grid-template-columns: 1fr; }
 }
