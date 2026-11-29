@@ -175,9 +175,10 @@ table.errata { width: 100%; border-collapse: collapse; font-size: .95rem; }
   .wrap { padding: 0 16px; }
   .header-inner { flex-direction: column; align-items: stretch; gap: 4px; padding-top: 14px; }
   .nav { margin: 0 -16px; padding: 2px 10px 14px; }
-  .nav a { padding: 5px 7px; font-size: 1.2rem; }
+  .nav a { padding: 4px 9px; font-size: 1.5rem; line-height: 1.4; }
+  .nav { flex-wrap: wrap; overflow-x: visible; row-gap: 2px; }  /* 큰 글자: 화면 폭을 넘으면 두 줄로 */
   .brand { font-size: 1.28rem; }
-  html { scroll-padding-top: 150px; }
+  html { scroll-padding-top: 190px; }
   .home-hero { padding: 10px 0 6px; }
   .home-hero .title { font-size: 1.9rem; }
   .link-groups { grid-template-columns: 1fr; }
