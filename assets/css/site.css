@@ -19,7 +19,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 70px; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 58px; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--slate); color: var(--text);
   font-family: var(--sans-ko); font-size: 16px; line-height: 1.75;
@@ -34,14 +34,14 @@ h1, h2, h3 { line-height: 1.35; margin: 0 0 .6em; color: var(--gold); }
 hr.rule { border: 0; border-top: 1px solid var(--slate-line); margin: 0; }
 
 /* ---------- 공통 헤더 ---------- */
-.site-header { position: sticky; top: 0; z-index: 10; background: #ffffff; border-bottom: 1px solid #d8dee5; }  /* 밝은 머리 막대: Safari·iPhone 주소창도 밝게 칠해짐 */
-.header-inner { display: flex; align-items: center; gap: 20px; min-height: 58px; }
-.brand { font-family: var(--serif-en); font-style: italic; font-weight: 700; font-size: 1.3rem; color: #8a6a00; text-decoration: none; white-space: nowrap; }
-.brand:hover { color: #8a6a00; }
+.site-header { position: sticky; top: 0; z-index: 10; background: #dccfaa; border-bottom: 1px solid #c4b385; }  /* 모래색 머리 막대: 금색 제목과 어울리고 Safari·iPhone 주소창도 밝게 칠해짐 */
+.header-inner { display: flex; align-items: center; gap: 20px; min-height: 46px; }
+.brand { font-family: var(--serif-en); font-style: italic; font-weight: 700; font-size: 1.2rem; color: #6b5000; text-decoration: none; white-space: nowrap; }
+.brand:hover { color: #6b5000; }
 .nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .nav::-webkit-scrollbar { display: none; }
-.nav a { color: var(--slate-deep); text-decoration: none; padding: 6px 10px; border-radius: 6px; white-space: nowrap; font-size: .95rem; }
-.nav a:hover, .nav a.active, .nav a[aria-current="page"] { background: #f3eedd; color: #8a6a00; }
+.nav a { color: #2f3d4c; text-decoration: none; padding: 4px 10px; border-radius: 6px; white-space: nowrap; font-size: .92rem; }
+.nav a:hover, .nav a.active, .nav a[aria-current="page"] { background: #cbbb8f; color: #5c4400; }
 
 /* ---------- 홈: 첫 화면 (기존 가운데 정렬 제목 블록) ---------- */
 .home-hero { text-align: center; padding: 48px 0 36px; }
@@ -100,7 +100,7 @@ a.book-card:hover { border-color: var(--gold); color: var(--text); }
 .meta { color: var(--muted); margin-top: -.4em; }
 .edition { background: rgba(255,255,255,.06); border-left: 3px solid var(--gold); padding: 12px 16px; border-radius: 0 var(--radius) var(--radius) 0; margin: 16px 0; }
 .edition b { color: var(--gold); }
-.tabs { position: sticky; top: calc(var(--hdr, 59px) - 1px); z-index: 5; background: var(--slate); border-bottom: 1px solid var(--slate-line); }
+.tabs { position: sticky; top: calc(var(--hdr, 47px) - 1px); z-index: 5; background: var(--slate); border-bottom: 1px solid var(--slate-line); }
 .tabs .wrap { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
 .tabs a { padding: 10px 12px; text-decoration: none; color: var(--muted); white-space: nowrap; border-bottom: 2px solid transparent; }
 .tabs a:hover, .tabs a.active { color: var(--gold); border-bottom-color: var(--gold); }
@@ -173,9 +173,9 @@ table.errata { width: 100%; border-collapse: collapse; font-size: .95rem; }
 @media (max-width: 640px) {
   body { font-size: 15.5px; }
   .wrap { padding: 0 16px; }
-  .header-inner { flex-direction: column; align-items: stretch; gap: 0; padding-top: 8px; }
-  .nav { margin: 0 -16px; padding: 2px 10px 8px; }
-  html { scroll-padding-top: 150px; }
+  .header-inner { flex-direction: column; align-items: stretch; gap: 0; padding-top: 5px; }
+  .nav { margin: 0 -16px; padding: 0 10px 5px; }
+  html { scroll-padding-top: 130px; }
   .home-hero { padding: 32px 0 24px; }
   .home-hero .title { font-size: 1.9rem; }
   .link-groups { grid-template-columns: 1fr; }
