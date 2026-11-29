@@ -54,6 +54,8 @@ hr.rule { border: 0; border-top: 1px solid var(--slate-line); margin: 0; }
 .home-section { padding: 36px 0; }
 .link-groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
 .group { background: rgba(255,255,255,.05); border: 1px solid var(--slate-line); border-radius: var(--radius); padding: 16px 18px; }
+.group:target { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(233,195,88,.35); }  /* 메뉴로 이동한 항목 강조 */
+.end-spacer { height: max(0px, calc(100vh - 600px)); }
 .group h2 { font-size: 1.02rem; margin: 0 0 .4em; }
 .group p { margin: 0; line-height: 1.9; }
 .group a { margin-right: .35em; }
