@@ -7,12 +7,8 @@
    ▶ 페이지의 신고 링크: <a class="report-btn" data-book="책 이름 (설문지 선택지와 똑같이)">…</a>
      data-book 이 있으면 설문지에서 그 책이 미리 선택된 채로 열립니다. */
 var REPORT_FORM = {
-  url: "https://docs.google.com/forms/d/e/1FAIpQLSfhSaKtW_fTNqF1ftgYFArAHUqr78Wm5mEj083RIeSzyCKyug/viewform",
-  bookEntry: "entry.1308443212",
-  editionEntries: {   // 책별 '판' 질문 (지금은 판을 미리 고르지 않음)
-    "vector-matrix": "entry.757268943", "calculus": "entry.1064473399", "set-theory": "entry.153602328",
-    "topology": "entry.651282907", "vector-matrix-ai": "entry.288601128"
-  }
+  url: "https://docs.google.com/forms/d/e/1FAIpQLScUmCc-aXIsJnm4YGIizlQqCiqyX6kAEDoprDVe1rqBFL9S0g/viewform",
+  bookEntry: "entry.1650614276"
 };
 var REPORT_EMAIL = "sjl@cbnu.ac.kr";
 
