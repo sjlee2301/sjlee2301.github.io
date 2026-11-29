@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>벡터와 행렬 · 이석종</title>
+<meta name="description" content="이석종 『이공계 학생을 위한 벡터와 행렬』: 책 소개, 정오표, 오류 신고, 동영상 강의">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../index.html">Seok Jong Lee's Home</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../../index.html#books" aria-current="page">저서</a>
+      <a href="../../index.html#videos">동영상 강의</a>
+      <a href="../../index.html#errata">정오표</a>
+      <a href="../../sjlee-cv.html">약력</a>
+      <a href="https://blog.naver.com/math-101" target="_blank" rel="noopener">블로그</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap crumb"><a href="../../index.html">홈</a> › <a href="../../index.html#books">저서</a> › 벡터와 행렬</div>
+
+  <section class="wrap book-hero" id="about">
+    <img src="images/cover-2020.jpg" width="663" height="900" alt="『이공계 학생을 위한 벡터와 행렬』 앞표지">
+    <div>
+      <h1><small>이공계 학생을 위한</small>벡터와 행렬</h1>
+      <p class="meta">이석종 지음 · 교우사 · 2020</p>
+      <p>벡터와 행렬을 충분히 배우지 못하고 대학에 들어온 이공계 신입생을 위한 교재입니다. 주당 2∼3시간의 교양수학·산업수학 강의용으로 구성했지만 혼자서도 공부할 수 있도록 했습니다. 난해한 이론은 덜어 내고 기본 개념과 원리, 여러 분야의 활용 예를 중심으로 설명합니다.</p>
+      <ol class="toc">
+        <li>행렬</li>
+        <li>행렬식과 역행렬</li>
+        <li>선형시스템과 행렬</li>
+        <li>평면과 공간에서의 벡터</li>
+        <li>벡터공간과 기저</li>
+        <li>선형변환과 행렬</li>
+        <li>고유값과 고유벡터</li>
+        <li>고유벡터의 응용: 영상 인식</li>
+      </ol>
+    </div>
+  </section>
+
+  <nav class="tabs" aria-label="이 책 페이지 안 메뉴">
+    <div class="wrap">
+      <a href="#errata">정오표</a>
+      <a href="#report">오류 신고</a>
+      <a href="#videos">동영상 강의</a>
+    </div>
+  </nav>
+
+  <section class="bsec" id="errata">
+    <div class="wrap">
+      <h2>정오표 <span class="note" style="font-weight:400">— 2020년판</span></h2>
+      <p class="lead">지금까지 찾은 오류입니다. <span class="badge">추가 보고</span>는 처음 정오표 이후에 새로 찾은 항목입니다.</p>
+      <div class="errata-tools">
+        <label class="search"><span class="visually-hidden">쪽 번호나 낱말로 찾기</span>
+          <input id="errata-filter" type="search" placeholder="쪽 번호나 낱말로 찾기 (예: 205)" autocomplete="off"></label>
+        <span id="errata-count" class="count" aria-live="polite"></span>
+        <a class="btn small ghost" href="../../matrix-erratum.pdf" download>PDF로 받기</a>
+      </div>
+      <div class="table-wrap">
+        <table class="errata">
+          <thead><tr><th scope="col">쪽</th><th scope="col">위치</th><th scope="col">잘못된 내용</th><th scope="col">바른 내용</th></tr></thead>
+          <tbody id="errata-body">
+<tr><td class="pg" data-label="쪽">12</td><td data-label="위치"></td><td class="wrong" data-label="잘못된 내용">—</td><td class="right" data-label="바른 내용">증명 부분에서 항번호 (5)와 (7)의 내용을 바꿀 것</td></tr>
+<tr><td class="pg" data-label="쪽">20</td><td data-label="위치">1행</td><td class="wrong" data-label="잘못된 내용">주문하자</td><td class="right" data-label="바른 내용">주문하고자</td></tr>
+<tr><td class="pg" data-label="쪽">27</td><td data-label="위치">교대행렬 정의 아래 설명 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">임의에 $ij$에 대하여</td><td class="right" data-label="바른 내용">임의의 $i, j$에 대하여</td></tr>
+<tr><td class="pg" data-label="쪽">28</td><td data-label="위치">마지막 행렬의 1행 성분</td><td class="wrong" data-label="잘못된 내용">$ 0 \ 2 \ 3 $</td><td class="right" data-label="바른 내용">$ 0 \ 2 \ -3$</td></tr>
+<tr><td class="pg" data-label="쪽">28</td><td data-label="위치">마지막 행렬의 2행 성분</td><td class="wrong" data-label="잘못된 내용">$ -2 \ 0 \ 6 $</td><td class="right" data-label="바른 내용">$ -2 \ 0 \ -6$</td></tr>
+<tr><td class="pg" data-label="쪽">29</td><td data-label="위치">첫째 행렬의 1행 성분</td><td class="wrong" data-label="잘못된 내용">$ 0 \ 1 $</td><td class="right" data-label="바른 내용">$ 0 \ -3$</td></tr>
+<tr><td class="pg" data-label="쪽">40</td><td data-label="위치">문제 15</td><td class="wrong" data-label="잘못된 내용">$ AA^t $</td><td class="right" data-label="바른 내용">$ AA^\intercal$</td></tr>
+<tr><td class="pg" data-label="쪽">41</td><td data-label="위치">문제 19 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">가능한한</td><td class="right" data-label="바른 내용">가능한 한</td></tr>
+<tr><td class="pg" data-label="쪽">45</td><td data-label="위치">4행 중</td><td class="wrong" data-label="잘못된 내용">$ (-7)\cdot 5\cdot (-3) $</td><td class="right" data-label="바른 내용">$ (-7)\cdot 5\cdot 3 $</td></tr>
+<tr><td class="pg" data-label="쪽">47</td><td data-label="위치">부호함수의 성질 (1) <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$\mathrm{sgn}(\sigma)=1 $</td><td class="right" data-label="바른 내용">$ \mathrm{sgn}(1)=1$</td></tr>
+<tr><td class="pg" data-label="쪽">54</td><td data-label="위치">풀이 (2) 중</td><td class="wrong" data-label="잘못된 내용">$ | B |=1 $</td><td class="right" data-label="바른 내용">$ |B|=-1$</td></tr>
+<tr><td class="pg" data-label="쪽">54</td><td data-label="위치">풀이 (2) 중 행렬식의 1행 성분</td><td class="wrong" data-label="잘못된 내용">$1 \ \ 2\ -1 $</td><td class="right" data-label="바른 내용">$ -1\ \ 2 \ -1$</td></tr>
+<tr><td class="pg" data-label="쪽">66</td><td data-label="위치">암호 예</td><td class="wrong" data-label="잘못된 내용">이 메지지를</td><td class="right" data-label="바른 내용">이 메시지를</td></tr>
+<tr><td class="pg" data-label="쪽">72</td><td data-label="위치">행렬 $B$의 성분 중 2번째 성분</td><td class="wrong" data-label="잘못된 내용">$b_1 $</td><td class="right" data-label="바른 내용">$ b_2$</td></tr>
+<tr><td class="pg" data-label="쪽">73</td><td data-label="위치">마지막 행렬 성분 중 2번째 성분</td><td class="wrong" data-label="잘못된 내용">$b_1 $</td><td class="right" data-label="바른 내용">$ b_2$</td></tr>
+<tr><td class="pg" data-label="쪽">78</td><td data-label="위치">첫번째 행렬 성분 중</td><td class="wrong" data-label="잘못된 내용">$b_n $</td><td class="right" data-label="바른 내용">$ b_m$</td></tr>
+<tr><td class="pg" data-label="쪽">93</td><td data-label="위치">벡터의 합 정의 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$\Delta PQS'$의 빗변</td><td class="right" data-label="바른 내용">$\Delta PQS'$의 변</td></tr>
+<tr><td class="pg" data-label="쪽">105</td><td data-label="위치">예제 풀이 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">마지막 줄: $\theta=\cos^{-1}(1/\sqrt{3}) $</td><td class="right" data-label="바른 내용">$ \theta=\cos^{-1}(1/\sqrt{3})\thickapprox 54^\circ 44'$</td></tr>
+<tr><td class="pg" data-label="쪽">109</td><td data-label="위치">밑에서 6행</td><td class="wrong" data-label="잘못된 내용">$ u_2^3 $</td><td class="right" data-label="바른 내용">$ u_3^2 $</td></tr>
+<tr><td class="pg" data-label="쪽">109</td><td data-label="위치">$\mathbb{R}^4$의 두 벡터 사잇각 예 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$\cos^{-1}\frac{37}{\sqrt{41}\sqrt{106}} $</td><td class="right" data-label="바른 내용">$ \cos^{-1}\frac{37}{\sqrt{41}\sqrt{105}}$</td></tr>
+<tr><td class="pg" data-label="쪽">120</td><td data-label="위치">연습문제 9</td><td class="wrong" data-label="잘못된 내용">$-{\norm{{\overrightarrow{OP}}}}\,{\norm{{\overrightarrow{OQ}}}}\cos\theta $</td><td class="right" data-label="바른 내용">$ -2{\norm{{\overrightarrow{OP}}}}\,{\norm{{\overrightarrow{OQ}}}}\cos\theta$</td></tr>
+<tr><td class="pg" data-label="쪽">127</td><td data-label="위치">1행</td><td class="wrong" data-label="잘못된 내용">$+ 0 x^n $</td><td class="right" data-label="바른 내용">$ + 0 x^m$</td></tr>
+<tr><td class="pg" data-label="쪽">130</td><td data-label="위치">부분공간 절 첫 문장 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">선형시스템의 해를 구하면</td><td class="right" data-label="바른 내용">동차 선형시스템의 해집합은</td></tr>
+<tr><td class="pg" data-label="쪽">130</td><td data-label="위치">부분공간 판정 정리 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$V$의 부분집합 $W$가</td><td class="right" data-label="바른 내용">$V$의 공집합이 아닌 부분집합 $W$가</td></tr>
+<tr><td class="pg" data-label="쪽">133</td><td data-label="위치">행렬 $X$ 성분</td><td class="wrong" data-label="잘못된 내용">$b_1, b_2, b_m $</td><td class="right" data-label="바른 내용">$ x_1, x_2, x_n$</td></tr>
+<tr><td class="pg" data-label="쪽">139</td><td data-label="위치">예 5.35 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">세 위치벡터는 같은 평면상에</td><td class="right" data-label="바른 내용">세 위치벡터는 원점을 지나는 같은 평면 위에</td></tr>
+<tr><td class="pg" data-label="쪽">142</td><td data-label="위치">실수 벡터공간의 차원 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$1$을 기저로</td><td class="right" data-label="바른 내용">$\{1\}$을 기저로</td></tr>
+<tr><td class="pg" data-label="쪽">143</td><td data-label="위치">정의 3행</td><td class="wrong" data-label="잘못된 내용">$\alpha_1\bold{v}_1 + \alpha\bold{v}_2 + \cdots $</td><td class="right" data-label="바른 내용">$ \alpha_1\bold{v}_1 + \alpha_2\bold{v}_2 + \cdots $</td></tr>
+<tr><td class="pg" data-label="쪽">144</td><td data-label="위치">2행</td><td class="wrong" data-label="잘못된 내용">$3(1,0)+2(0,1) $</td><td class="right" data-label="바른 내용">$ 3(1,1)+ 2(1,-1) $ 하며</td></tr>
+<tr><td class="pg" data-label="쪽">145</td><td data-label="위치">행렬을 이용한 좌표 예제 풀이 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">기저 벡터들의 크기가 1이 되도록 상수배를 한다.</td><td class="right" data-label="바른 내용">기저 벡터들을 각각 크기의 제곱인 $2$로 나눈다.</td></tr>
+<tr><td class="pg" data-label="쪽">154</td><td data-label="위치">첫번째 행렬, 2행1열 성분</td><td class="wrong" data-label="잘못된 내용">$a_{22} $</td><td class="right" data-label="바른 내용">$ a_{21}$</td></tr>
+<tr><td class="pg" data-label="쪽">160</td><td data-label="위치">정리 증명 끝 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">이 식은 모두 $\mathbf{x}\in V$에 대해</td><td class="right" data-label="바른 내용">이 식은 모든 $\mathbf{x}\in V$에 대해</td></tr>
+<tr><td class="pg" data-label="쪽">162</td><td data-label="위치">마지막 행</td><td class="wrong" data-label="잘못된 내용">하면</td><td class="right" data-label="바른 내용">하며</td></tr>
+<tr><td class="pg" data-label="쪽">165</td><td data-label="위치">밑에서 2행</td><td class="wrong" data-label="잘못된 내용">$ 3x+ 4y $</td><td class="right" data-label="바른 내용">$ 3x - 4y$</td></tr>
+<tr><td class="pg" data-label="쪽">175</td><td data-label="위치">예제 7.7 풀이 끝에 추가 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">—</td><td class="right" data-label="바른 내용">(추가) 또한 $z$축 위의 영이 아닌 벡터들은 정사영하면 영벡터가 되므로 고유값 $0$에 대한 고유벡터이다.</td></tr>
+<tr><td class="pg" data-label="쪽">201</td><td data-label="위치">마지막 행</td><td class="wrong" data-label="잘못된 내용">0인 아닌</td><td class="right" data-label="바른 내용">0이 아닌</td></tr>
+<tr><td class="pg" data-label="쪽">205</td><td data-label="위치">(2) $\lambda=0$에 대한 고유벡터 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$a(1,0,1)^\intercal $</td><td class="right" data-label="바른 내용">$ a(1,0,1)^\intercal+b(0,1,0)^\intercal$ ($a, b$는 동시에 $0$이 아닌 실수)</td></tr>
+<tr><td class="pg" data-label="쪽">205∼206</td><td data-label="위치">(4)∼(5) 단계 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$\mathbf{v}_2=A\mathbf{u}_2=\mathbf{0}$을 정규화한 것처럼 처리, $V$의 2열과 $V^\intercal$의 2행이 $(0,\ 0)$</td><td class="right" data-label="바른 내용">$\mathbf{v}_2=A\mathbf{u}_2=\mathbf{0}$은 정규화할 수 없으므로 고유값 $0$에 대한 $AA^\intercal$의 단위 고유벡터 $\mathbf{v}_2=(\frac{\sqrt{2}}{2},-\frac{\sqrt{2}}{2})^\intercal$를 직접 구한다. $V$의 2열과 $V^\intercal$의 2행(5번의 $V^\intercal$ 포함)은 $(\frac{\sqrt{2}}{2},\ -\frac{\sqrt{2}}{2})$ (좌표 계산 결과는 같다)</td></tr>
+<tr><td class="pg" data-label="쪽">207</td><td data-label="위치">1번 항목 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">64차 차원의</td><td class="right" data-label="바른 내용">64차원의</td></tr>
+<tr><td class="pg" data-label="쪽">213</td><td data-label="위치">6번 $\lambda=12$, $\lambda=6$일 경우의 식에서 왼쪽 행렬 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$A=\left(\begin{smallmatrix}0&amp;-1&amp; 1\\ 2 &amp;-2 &amp;0\\ -2&amp;0&amp;2\end{smallmatrix}\right) $</td><td class="right" data-label="바른 내용">$ \Omega=\left(\begin{smallmatrix}2&amp;2&amp;2\\ 2&amp;8&amp;-4\\ 2&amp;-4&amp;8\end{smallmatrix}\right)$</td></tr>
+<tr><td class="pg" data-label="쪽">220</td><td data-label="위치">16. (1) 두번째 행렬의 2행 성분</td><td class="wrong" data-label="잘못된 내용">$\frac{3}{2} $</td><td class="right" data-label="바른 내용">$ -\frac{3}{2} $</td></tr>
+<tr><td class="pg" data-label="쪽">226</td><td data-label="위치">3. (4)</td><td class="wrong" data-label="잘못된 내용">$y=-1$</td><td class="right" data-label="바른 내용">$ y=-11$</td></tr>
+<tr><td class="pg" data-label="쪽">228</td><td data-label="위치">11.</td><td class="wrong" data-label="잘못된 내용">$(1,4,-3)=\e_1+4\e_2-3\e_3 $</td><td class="right" data-label="바른 내용">$ (1,-4,-3)=\e_1-4\e_2-3\e_3$</td></tr>
+<tr><td class="pg" data-label="쪽">228</td><td data-label="위치">12.</td><td class="wrong" data-label="잘못된 내용">$(0,1,1) $</td><td class="right" data-label="바른 내용">$ \mathbf{w}=(0,1,1)+t(-1,3,2)$ ($t$는 임의의 실수).</td></tr>
+<tr><td class="pg" data-label="쪽">233</td><td data-label="위치">(6) 행렬, 1행 성분</td><td class="wrong" data-label="잘못된 내용">$\cos\theta \ \ 0 \ - \sin \theta $</td><td class="right" data-label="바른 내용">$ \cos\theta \ \ 0 \ \sin \theta $</td></tr>
+<tr><td class="pg" data-label="쪽">233</td><td data-label="위치">(6) 행렬, 3행 성분</td><td class="wrong" data-label="잘못된 내용">$\sin \theta \ \ 0 \ \cos\theta $</td><td class="right" data-label="바른 내용">$ -\sin \theta \ \ 0 \ \cos\theta $</td></tr>
+<tr><td class="pg" data-label="쪽">234</td><td data-label="위치">2. (3)</td><td class="wrong" data-label="잘못된 내용">$&lt;(0,\, 0,\, 1)^\intercal &gt;, &lt;(1,\, 1,\, 0)^\intercal&gt;\, $</td><td class="right" data-label="바른 내용">$ &lt;(0,\, 0,\, 1)^\intercal, (1,\, 1,\, 0)^\intercal\, &gt;$</td></tr>
+<tr><td class="pg" data-label="쪽">234</td><td data-label="위치">3. (1)</td><td class="wrong" data-label="잘못된 내용">$&lt;(1,\, -2)^\intercal &gt; $</td><td class="right" data-label="바른 내용">$ &lt;(1,\, 2)^\intercal &gt;$</td></tr>
+          </tbody>
+        </table>
+        <p id="errata-empty" class="empty" hidden>찾는 항목이 없습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bsec" id="report">
+    <div class="wrap report">
+      <div>
+        <h2>오류 신고</h2>
+        <p class="lead">잘못된 곳을 찾으셨다면 알려 주세요. 확인한 뒤 정오표에 싣고 다음 판에 반영하겠습니다. 정오표에 이미 있는 항목인지 먼저 찾아봐 주세요.</p>
+        <ol class="steps">
+          <li><b>책 이름</b><span>이공계 학생을 위한 벡터와 행렬</span></li>
+          <li><b>판</b><span>2020년판</span></li>
+          <li><b>쪽</b><span>예: 73쪽</span></li>
+          <li><b>위치</b><span>예: 마지막 행렬 성분 중 2번째 성분</span></li>
+          <li><b>현재 내용</b><span>책에 적힌 그대로 (예: $b_1$)</span></li>
+          <li><b>수정 제안</b><span>바른 내용과 이유 (예: $b_2$)</span></li>
+        </ol>
+        <p class="example">예시: 벡터와 행렬, 165쪽, 밑에서 2행: $3x+4y \to 3x-4y$</p>
+      </div>
+      <div class="mail-card">
+        <h3>신고 메일 쓰기</h3>
+        <p>받는 곳: <span class="addr">sjl@cbnu.ac.kr</span><br>버튼을 누르면 아래 양식이 담긴 메일 창이 열립니다.</p>
+        <pre id="report-template">책 이름: 이공계 학생을 위한 벡터와 행렬
+판: 2020년판
+쪽:
+위치:
+현재 내용:
+수정 제안:
+보내는 사람(선택):</pre>
+        <div class="actions">
+          <a id="mail-btn" class="btn" href="mailto:sjl@cbnu.ac.kr">메일로 신고하기</a>
+          <button id="copy-btn" class="btn ghost" type="button">양식 복사</button>
+        </div>
+        <p id="mail-status" class="note" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bsec" id="videos">
+    <div class="wrap">
+      <h2>동영상 강의</h2>
+      <p class="lead">장별 강의 동영상을 준비하고 있습니다. 올라오는 대로 연결합니다. 다른 과목 강의는 <a href="https://www.youtube.com/@math-101/playlists" target="_blank" rel="noopener">YouTube 재생목록</a>에서 볼 수 있습니다.</p>
+      <ol class="video-list">
+        <li><a class="video pending" aria-disabled="true"><span class="ch">1장</span>행렬<span class="st">준비 중</span></a></li>
+        <li><a class="video pending" aria-disabled="true"><span class="ch">2장</span>행렬식과 역행렬<span class="st">준비 중</span></a></li>
+        <li><a class="video pending" aria-disabled="true"><span class="ch">3장</span>선형시스템과 행렬<span class="st">준비 중</span></a></li>
+        <li><a class="video pending" aria-disabled="true"><span class="ch">4장</span>평면과 공간에서의 벡터<span class="st">준비 중</span></a></li>
+        <li><a class="video pending" aria-disabled="true"><span class="ch">5장</span>벡터공간과 기저<span class="st">준비 중</span></a></li>
+        <li><a class="video pending" aria-disabled="true"><span class="ch">6장</span>선형변환과 행렬<span class="st">준비 중</span></a></li>
+        <li><a class="video pending" aria-disabled="true"><span class="ch">7장</span>고유값과 고유벡터<span class="st">준비 중</span></a></li>
+        <li><a class="video pending" aria-disabled="true"><span class="ch">8장</span>고유벡터의 응용: 영상 인식<span class="st">준비 중</span></a></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><hr class="rule" style="margin-bottom:18px">© 이석종 · <a href="../../index.html">sjlee2301.github.io</a></div>
+</footer>
+
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<script defer src="js/book.js"></script>
+</body>
+</html>
