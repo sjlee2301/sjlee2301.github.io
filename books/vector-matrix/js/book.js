@@ -1,5 +1,4 @@
 /* 벡터와 행렬 저서 페이지: 수식 표시, 정오표 찾기, 신고 메일, 현재 탭 표시 */
-var REPORT_EMAIL = "sjl@cbnu.ac.kr";
 
 (function () {
   function renderMath() {
@@ -35,19 +34,6 @@ var REPORT_EMAIL = "sjl@cbnu.ac.kr";
   }
   input.addEventListener("input", filter);
   filter();
-
-  /* 신고 메일 */
-  var template = document.getElementById("report-template").textContent;
-  document.getElementById("mail-btn").href = "mailto:" + REPORT_EMAIL +
-    "?subject=" + encodeURIComponent("[벡터와 행렬] 오류 신고") +
-    "&body=" + encodeURIComponent(template + "\n");
-  var status = document.getElementById("mail-status");
-  document.getElementById("copy-btn").addEventListener("click", function () {
-    if (!navigator.clipboard) { status.textContent = "양식을 직접 선택해 복사해 주세요."; return; }
-    navigator.clipboard.writeText(template).then(
-      function () { status.textContent = "양식을 복사했습니다."; },
-      function () { status.textContent = "복사하지 못했습니다. 양식을 직접 선택해 복사해 주세요."; });
-  });
 
   /* 헤더 높이에 맞춰 책 안 메뉴(탭)를 붙임 */
   var hdr = document.querySelector(".site-header");

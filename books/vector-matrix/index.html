@@ -124,36 +124,11 @@
   </section>
 
   <section class="bsec" id="report">
-    <div class="wrap report">
-      <div>
-        <h2>오류 신고</h2>
-        <p class="lead">잘못된 곳을 찾으셨다면 알려 주세요. 확인한 뒤 정오표에 싣고 다음 판에 반영하겠습니다. 정오표에 이미 있는 항목인지 먼저 찾아봐 주세요.</p>
-        <ol class="steps">
-          <li><b>책 이름</b><span>이공계 학생을 위한 벡터와 행렬</span></li>
-          <li><b>판</b><span>2020년판</span></li>
-          <li><b>쪽</b><span>예: 73쪽</span></li>
-          <li><b>위치</b><span>예: 마지막 행렬 성분 중 2번째 성분</span></li>
-          <li><b>현재 내용</b><span>책에 적힌 그대로 (예: $b_1$)</span></li>
-          <li><b>수정 제안</b><span>바른 내용과 이유 (예: $b_2$)</span></li>
-        </ol>
-        <p class="example">예시: 벡터와 행렬, 165쪽, 밑에서 2행: $3x+4y \to 3x-4y$</p>
-      </div>
-      <div class="mail-card">
-        <h3>신고 메일 쓰기</h3>
-        <p>받는 곳: <span class="addr">sjl@cbnu.ac.kr</span><br>버튼을 누르면 아래 양식이 담긴 메일 창이 열립니다.</p>
-        <pre id="report-template">책 이름: 이공계 학생을 위한 벡터와 행렬
-판: 2020년판
-쪽:
-위치:
-현재 내용:
-수정 제안:
-보내는 사람(선택):</pre>
-        <div class="actions">
-          <a id="mail-btn" class="btn" href="mailto:sjl@cbnu.ac.kr">메일로 신고하기</a>
-          <button id="copy-btn" class="btn ghost" type="button">양식 복사</button>
-        </div>
-        <p id="mail-status" class="note" aria-live="polite"></p>
-      </div>
+    <div class="wrap">
+      <h2>오류 신고</h2>
+      <p class="lead">잘못된 곳을 찾으셨다면 오류 신고 양식으로 알려 주세요. 『이공계 학생을 위한 벡터와 행렬』이 미리 선택된 양식이 열리면, 판을 고르고 쪽·위치·현재 내용·수정 제안을 채워 보내면 됩니다. 확인한 뒤 정오표에 싣고 다음 판에 반영하겠습니다.</p>
+      <p><a class="btn report-btn" data-book="이공계 학생을 위한 벡터와 행렬" href="mailto:sjl@cbnu.ac.kr">오류 신고하기</a></p>
+      <p class="note">보내기 전에 위 정오표에 이미 있는 항목인지 확인해 주세요.</p>
     </div>
   </section>
 
@@ -182,5 +157,6 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
 <script defer src="js/book.js"></script>
+<script defer src="../../assets/js/report.js"></script>
 </body>
 </html>
