@@ -34,14 +34,14 @@ h1, h2, h3 { line-height: 1.35; margin: 0 0 .6em; color: var(--gold); }
 hr.rule { border: 0; border-top: 1px solid var(--slate-line); margin: 0; }
 
 /* ---------- 공통 헤더 ---------- */
-.site-header { position: sticky; top: 0; z-index: 10; background: var(--slate-deep); border-bottom: 1px solid var(--slate-line); }
+.site-header { position: sticky; top: 0; z-index: 10; background: #ffffff; border-bottom: 1px solid #d8dee5; }  /* 밝은 머리 막대: Safari·iPhone 주소창도 밝게 칠해짐 */
 .header-inner { display: flex; align-items: center; gap: 20px; min-height: 58px; }
-.brand { font-family: var(--serif-en); font-style: italic; font-weight: 700; font-size: 1.3rem; color: var(--gold); text-decoration: none; white-space: nowrap; }
-.brand:hover { color: var(--gold); }
+.brand { font-family: var(--serif-en); font-style: italic; font-weight: 700; font-size: 1.3rem; color: #8a6a00; text-decoration: none; white-space: nowrap; }
+.brand:hover { color: #8a6a00; }
 .nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .nav::-webkit-scrollbar { display: none; }
-.nav a { color: var(--text); text-decoration: none; padding: 6px 10px; border-radius: 6px; white-space: nowrap; font-size: .95rem; }
-.nav a:hover, .nav a.active, .nav a[aria-current="page"] { background: rgba(255,255,255,.08); color: var(--gold); }
+.nav a { color: var(--slate-deep); text-decoration: none; padding: 6px 10px; border-radius: 6px; white-space: nowrap; font-size: .95rem; }
+.nav a:hover, .nav a.active, .nav a[aria-current="page"] { background: #f3eedd; color: #8a6a00; }
 
 /* ---------- 홈: 첫 화면 (기존 가운데 정렬 제목 블록) ---------- */
 .home-hero { text-align: center; padding: 48px 0 36px; }
