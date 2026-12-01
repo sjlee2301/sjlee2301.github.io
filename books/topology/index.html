@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#4f3b1c">  <!-- 브라우저 주소창·탭 막대 색 (머리 막대와 같은 짙은 갈색) -->
 <title>위상수학의 기초 · 이석종</title>
 <meta name="description" content="이석종 『위상수학의 기초』: 정오표, 오류 신고, 동영상 강의">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
 <link rel="stylesheet" href="../../assets/css/site.css">
 </head>
 <body>
@@ -61,12 +62,107 @@
 
   <section class="bsec" id="errata">
     <div class="wrap">
-      <h2>정오표</h2>
-      <p class="lead">지금까지 찾은 오류를 판별로 정리했습니다. 가지고 계신 책의 판을 확인한 뒤 해당 정오표를 열어 보세요.</p>
-      <div class="file-list">
-        <a class="file" href="../../topology-erratum-6.pdf" target="_blank"><span class="no">제6판</span><span class="t">위상수학의 기초 제6판 정오표</span><span class="m">PDF · 교우, 2022 · 2023년 6월 10일 현재</span></a>
-        <a class="file" href="../../topology-erratum-5.pdf" target="_blank"><span class="no">제5판</span><span class="t">위상수학의 기초 제5판 정오표</span><span class="m">PDF · 교우, 2015 · 2021년 12월 31일 현재</span></a>
+      <h2>정오표 <span class="note" style="font-weight:400">— 제6판(2022)</span></h2>
+      <p class="lead">지금까지 찾은 오류입니다. 쪽수는 제6판 인쇄본 기준입니다. (2026년 12월 1일 현재)</p>
+      <div class="errata-tools">
+        <label class="search"><span class="visually-hidden">쪽 번호나 낱말로 찾기</span>
+          <input id="errata-filter" type="search" placeholder="쪽 번호나 낱말로 찾기 (예: 281)" autocomplete="off"></label>
+        <span id="errata-count" class="count" aria-live="polite"></span>
+        <a class="btn small ghost" href="../../topology-erratum-6.pdf" download>PDF로 받기</a>
       </div>
+      <div class="table-wrap">
+        <table class="errata">
+          <thead><tr><th scope="col">쪽</th><th scope="col">위치</th><th scope="col">잘못된 내용</th><th scope="col">바른 내용</th></tr></thead>
+          <tbody id="errata-body">
+<tr><td class="pg" data-label="쪽">8</td><td data-label="위치">첨수집합족이 공집합인 경우의 설명</td><td class="wrong" data-label="잘못된 내용">공집합인 함수족</td><td class="right" data-label="바른 내용">공집합인 첨수집합족</td></tr>
+<tr><td class="pg" data-label="쪽">17</td><td data-label="위치">예 1.56</td><td class="wrong" data-label="잘못된 내용">$g(x)=x^{\frac{1}{3}}$</td><td class="right" data-label="바른 내용">$g(x)=\sqrt[3]{x}$</td></tr>
+<tr><td class="pg" data-label="쪽">24</td><td data-label="위치">정의 1.81 (5)</td><td class="wrong" data-label="잘못된 내용">$R(x)=\{x^*\mid x^*Rx\}$를 $X$의 동치류</td><td class="right" data-label="바른 내용">$x$의 동치류</td></tr>
+<tr><td class="pg" data-label="쪽">28</td><td data-label="위치">정리 1.91 증명</td><td class="wrong" data-label="잘못된 내용">$a_m&lt;b_m\leq b_n$</td><td class="right" data-label="바른 내용">$a_m\leq b_m\leq b_n$</td></tr>
+<tr><td class="pg" data-label="쪽">28</td><td data-label="위치">정리 1.91 증명</td><td class="wrong" data-label="잘못된 내용">$a_m\leq a_n&lt;b_n$</td><td class="right" data-label="바른 내용">$a_m\leq a_n\leq b_n$</td></tr>
+<tr><td class="pg" data-label="쪽">33</td><td data-label="위치">정리 2.6 증명 1행</td><td class="wrong" data-label="잘못된 내용">만일 $I=\emptyset\,$일 경우는 $\bigcup_{i\in \emptyset}G_i=\emptyset\,$이 되어</td><td class="right" data-label="바른 내용">만일 $\bigcup_{i\in I}G_i=\emptyset\,$이면</td></tr>
+<tr><td class="pg" data-label="쪽">33</td><td data-label="위치">정리 2.6 증명 2행</td><td class="wrong" data-label="잘못된 내용">$I\neq \emptyset$</td><td class="right" data-label="바른 내용">$\bigcup_{i\in I}G_i\neq \emptyset\,$</td></tr>
+<tr><td class="pg" data-label="쪽">40</td><td data-label="위치">예제 2.29 풀이</td><td class="wrong" data-label="잘못된 내용">$F=\emptyset\,$일 경우 임의의 $G_{i_0}\in\mathcal G$에 대해 $\mathcal G^*=\{G_{i_0}\}$가 $\mathcal G$의 부분덮개이므로</td><td class="right" data-label="바른 내용">$F=\emptyset\,$일 경우에는 $\mathcal G$의 유한부분집합인 공집합족 $\mathcal G^*=\emptyset$이 $\mathcal G$의 유한부분덮개이므로</td></tr>
+<tr><td class="pg" data-label="쪽">45</td><td data-label="위치">예 2.49</td><td class="wrong" data-label="잘못된 내용">정수 $a_n$과 $a_m$의 차이가 임의의 양수보다 작아져야하고, 따라서</td><td class="right" data-label="바른 내용">$\epsilon=1$로 택하면 $|a_n-a_m|&lt;1$이 되어야 하고, 두 정수의 차가 1보다 작으므로</td></tr>
+<tr><td class="pg" data-label="쪽">60</td><td data-label="위치">정의 3.6의 5행</td><td class="wrong" data-label="잘못된 내용">srtonger</td><td class="right" data-label="바른 내용">stronger</td></tr>
+<tr><td class="pg" data-label="쪽">64</td><td data-label="위치">예제 3.19</td><td class="wrong" data-label="잘못된 내용">비이산공간이다</td><td class="right" data-label="바른 내용">무한집합의 비이산공간이다</td></tr>
+<tr><td class="pg" data-label="쪽">88</td><td data-label="위치">예제 4.14 풀이 끝에 추가</td><td class="wrong" data-label="잘못된 내용">—</td><td class="right" data-label="바른 내용">(iii) $[0,1)\in\mathcal T_l$이지만 $[0,1)\notin\mathcal T_u$이고, $(0,1]\in\mathcal T_u$이지만 $(0,1]\notin\mathcal T_l$이다. 따라서 $\mathcal T_l$과 $\mathcal T_u$는 서로 비교할 수 없다.</td></tr>
+<tr><td class="pg" data-label="쪽">89</td><td data-label="위치">5행</td><td class="wrong" data-label="잘못된 내용">$\mathcal T$의 정의에 의해</td><td class="right" data-label="바른 내용">$\mathcal B$가 $\mathcal T$의 기저이므로</td></tr>
+<tr><td class="pg" data-label="쪽">89</td><td data-label="위치">5,6,7행</td><td class="wrong" data-label="잘못된 내용">$k\in J$</td><td class="right" data-label="바른 내용">$k\in K$</td></tr>
+<tr><td class="pg" data-label="쪽">99</td><td data-label="위치">연습문제 4-4</td><td class="wrong" data-label="잘못된 내용">이산위상에 대한 가장 작은(coarsest) 부분기저 $\mathcal S$를 구하여라.</td><td class="right" data-label="바른 내용">이산위상에 대한 기저 중 가장 작은 것 $\mathcal B$를 구하여라.</td></tr>
+<tr><td class="pg" data-label="쪽">108</td><td data-label="위치">하단에서 7행</td><td class="wrong" data-label="잘못된 내용">$f|_{(-\infty,0)}:\real$</td><td class="right" data-label="바른 내용">$f|_{(-\infty,0)}:(-\infty,0)$</td></tr>
+<tr><td class="pg" data-label="쪽">108</td><td data-label="위치">하단에서 6행</td><td class="wrong" data-label="잘못된 내용">$f|_{[0,\infty)}:\real$</td><td class="right" data-label="바른 내용">$f|_{[0,\infty)}:[0,\infty)$</td></tr>
+<tr><td class="pg" data-label="쪽">122</td><td data-label="위치">하단에서 2행</td><td class="wrong" data-label="잘못된 내용">상함수가</td><td class="right" data-label="바른 내용">함수 $f:X\to Y$가 상함수가</td></tr>
+<tr><td class="pg" data-label="쪽">141</td><td data-label="위치">예제 6.19의 (3)번 1행</td><td class="wrong" data-label="잘못된 내용">따라서 $X$의</td><td class="right" data-label="바른 내용">따라서 $X$의 거리위상에서는</td></tr>
+<tr><td class="pg" data-label="쪽">151</td><td data-label="위치">예 6.48</td><td class="wrong" data-label="잘못된 내용">수열 ${&lt;}\pi_i(P_n){&gt;}$은 각 사영공간에서 $0$으로 수렴한다.</td><td class="right" data-label="바른 내용">수열 ${&lt;}\pi_i(P_n){&gt;}$은 모든 $i$에 대해 $\real$에서 $0$으로 수렴한다.</td></tr>
+<tr><td class="pg" data-label="쪽">163</td><td data-label="위치">정리 7.16 증명</td><td class="wrong" data-label="잘못된 내용">$\{B_n\in\mathcal B\mid x\in B_n\}$는 $X$의</td><td class="right" data-label="바른 내용">$\{B_n\in\mathcal B\mid x\in B_n\}$는 $x$의</td></tr>
+<tr><td class="pg" data-label="쪽">165</td><td data-label="위치">예 7.24 (5)</td><td class="wrong" data-label="잘못된 내용">왜내하면</td><td class="right" data-label="바른 내용">왜냐하면</td></tr>
+<tr><td class="pg" data-label="쪽">165</td><td data-label="위치">정리 7.26 증명</td><td class="wrong" data-label="잘못된 내용">가산 기저라 하자. 각각의 $B_n$에서</td><td class="right" data-label="바른 내용">가산 기저라 하자. 공집합이 아닌 각각의 $B_n$에서</td></tr>
+<tr><td class="pg" data-label="쪽">167</td><td data-label="위치">연습문제 7-4</td><td class="wrong" data-label="잘못된 내용">모든 기저는 가산 부분기저를 갖는가?</td><td class="right" data-label="바른 내용">모든 기저 $\mathcal B$는 가산집합이면서 기저가 되는 부분집합 $\mathcal B^*\subseteq\mathcal B$를 갖는가?</td></tr>
+<tr><td class="pg" data-label="쪽">175</td><td data-label="위치">정의 8.20</td><td class="wrong" data-label="잘못된 내용">$p\in G\quad F\subseteq H$</td><td class="right" data-label="바른 내용">$p\in G,\quad F\subseteq H$</td></tr>
+<tr><td class="pg" data-label="쪽">181</td><td data-label="위치">정의 8.36</td><td class="wrong" data-label="잘못된 내용">$f(p)=\begin{cases}\cdots\end{cases}$</td><td class="right" data-label="바른 내용">$f(x)=\begin{cases}\cdots\end{cases}$</td></tr>
+<tr><td class="pg" data-label="쪽">197</td><td data-label="위치">문제 9.37</td><td class="wrong" data-label="잘못된 내용">여가간공간</td><td class="right" data-label="바른 내용">여가산공간</td></tr>
+<tr><td class="pg" data-label="쪽">201</td><td data-label="위치">정리 9.52 증명</td><td class="wrong" data-label="잘못된 내용">그 극한점을 $a\in A$라 하자.</td><td class="right" data-label="바른 내용">그 극한을 $a\in A$라 하자.</td></tr>
+<tr><td class="pg" data-label="쪽">205</td><td data-label="위치">예제 9.67 풀이</td><td class="wrong" data-label="잘못된 내용">$\frac{\epsilon}{2}$-그물, $B_i=B(k_i,\frac{\epsilon}{2})\cap A$</td><td class="right" data-label="바른 내용">$\frac{\epsilon}{3}$-그물, $B_i=B(k_i,\frac{\epsilon}{3})\cap A$</td></tr>
+<tr><td class="pg" data-label="쪽">206</td><td data-label="위치">예 9.69</td><td class="wrong" data-label="잘못된 내용">등으로 이루어진 수열 $A=\{e_n\mid n\in\naturalN\}$</td><td class="right" data-label="바른 내용">등으로 이루어진 집합 $A=\{e_n\mid n\in\naturalN\}$</td></tr>
+<tr><td class="pg" data-label="쪽">216</td><td data-label="위치">정리 9.90 증명</td><td class="wrong" data-label="잘못된 내용">$x\in G^c$ 일 때</td><td class="right" data-label="바른 내용">$x\in X_\infty-G$ 일 때</td></tr>
+<tr><td class="pg" data-label="쪽">233</td><td data-label="위치">예 10.37 (1)</td><td class="wrong" data-label="잘못된 내용">구면 $S^2$에서는, 위에서 보인 함수 $g(x)=-x$를 제외한 모든 연속함수는 고정점을 갖는다는 것이 알려져 있다.</td><td class="right" data-label="바른 내용">구면 $S^2$ 위의 모든 점에 접하는 벡터를 연속적으로 주면 벡터가 $\mathbf{0}$이 되는 점이 반드시 존재한다는 것이 알려져 있다(hairy ball theorem).</td></tr>
+<tr><td class="pg" data-label="쪽">233</td><td data-label="위치">예 10.37 (1) 마지막 문장</td><td class="wrong" data-label="잘못된 내용">고정점정리에 의하면</td><td class="right" data-label="바른 내용">이 정리에 의하면</td></tr>
+<tr><td class="pg" data-label="쪽">238</td><td data-label="위치">예제 10.55 풀이</td><td class="wrong" data-label="잘못된 내용">$\overline{f_1}(x)=f_1(1-x)$</td><td class="right" data-label="바른 내용">$\overline{f_1}(t)=f_1(1-t)$</td></tr>
+<tr><td class="pg" data-label="쪽">246</td><td data-label="위치">예 10.88</td><td class="wrong" data-label="잘못된 내용">$A=\{\frac{1}{n}\mid n\in\naturalN\}$이라 하고</td><td class="right" data-label="바른 내용">$A=\{\frac{1}{n}\mid n\in\naturalN\}$이라 하고 $I=[0,1]$일 때</td></tr>
+<tr><td class="pg" data-label="쪽">266</td><td data-label="위치">문제 11.42 풀이 (2)</td><td class="wrong" data-label="잘못된 내용">$\{b,c\}\times\{u\}\}\}$</td><td class="right" data-label="바른 내용">$\{b,c\}\times\{u\}\}$</td></tr>
+<tr><td class="pg" data-label="쪽">266</td><td data-label="위치">정리 11.43 증명</td><td class="wrong" data-label="잘못된 내용">$X_{k_{j-1}}\times G_{k_j}\times X_{k_{j+1}}$</td><td class="right" data-label="바른 내용">$X_{k_j-1}\times G_{k_j}\times X_{k_j+1}$</td></tr>
+<tr><td class="pg" data-label="쪽">271</td><td data-label="위치">정리 11.61 증명</td><td class="wrong" data-label="잘못된 내용">$f^{-1}(\pi_{i_n}^{-1}(G_{i_n})))$</td><td class="right" data-label="바른 내용">$f^{-1}(\pi_{i_n}^{-1}(G_{i_n}))$</td></tr>
+<tr><td class="pg" data-label="쪽">274</td><td data-label="위치">보조정리 11.69 증명</td><td class="wrong" data-label="잘못된 내용">유한 부분집합 $\{A_1,\cdots,A_n\}$</td><td class="right" data-label="바른 내용">유한 부분집합 $\{A_1,\cdots,A_m\}$</td></tr>
+<tr><td class="pg" data-label="쪽">275</td><td data-label="위치">보조정리 11.70 (3) 증명</td><td class="wrong" data-label="잘못된 내용">$A$가 $\{B_1,\cdots,B_n\}$에 속하는 경우</td><td class="right" data-label="바른 내용">$A$가 $\{B_1,\cdots,B_m\}$에 속하는 경우</td></tr>
+<tr><td class="pg" data-label="쪽">276</td><td data-label="위치">정리 11.71 (티코노프 정리) 증명</td><td class="wrong" data-label="잘못된 내용">따라서 $F_k\in\mathcal M^*$이다.</td><td class="right" data-label="바른 내용">따라서 $F_j\in\mathcal M^*$이다.</td></tr>
+<tr><td class="pg" data-label="쪽">280</td><td data-label="위치">예제 11.82 풀이</td><td class="wrong" data-label="잘못된 내용">$(A_i,\mathcal T_i)=(\{0,1\},D)$</td><td class="right" data-label="바른 내용">$(A_i,\mathcal T_i)=(\{0,1\},\mathcal D)$</td></tr>
+<tr><td class="pg" data-label="쪽">281</td><td data-label="위치">정리 11.85 증명</td><td class="wrong" data-label="잘못된 내용">$\mathcal B=\{B(\mathbf 0,n)\in\real^n\mid n\in\naturalN\}$</td><td class="right" data-label="바른 내용">$\mathcal B=\{B(\mathbf 0,n)\mid n\in\naturalN\}$</td></tr>
+<tr><td class="pg" data-label="쪽">281</td><td data-label="위치">정리 11.85 증명</td><td class="wrong" data-label="잘못된 내용">그런데 이들은 모두 축소성을 가지므로, 가장 큰 $m$에 대해</td><td class="right" data-label="바른 내용">그런데 $n$이 커질수록 $B(\mathbf 0,n)$도 커지므로, $m=\max\{n_1,\cdots,n_k\}$에 대해</td></tr>
+<tr><td class="pg" data-label="쪽">281</td><td data-label="위치">예 11.86</td><td class="wrong" data-label="잘못된 내용">단위원</td><td class="right" data-label="바른 내용">단위구면</td></tr>
+<tr><td class="pg" data-label="쪽">299</td><td data-label="위치">12.4절</td><td class="wrong" data-label="잘못된 내용">구분짖는</td><td class="right" data-label="바른 내용">구분 짓는</td></tr>
+<tr><td class="pg" data-label="쪽">300</td><td data-label="위치">예 12.31</td><td class="wrong" data-label="잘못된 내용">제1범주에 속한다. 칸토어 집합 자체가 어디서도 조밀하지 않기 때문이다.</td><td class="right" data-label="바른 내용">$\real$에서 어디서도 조밀하지 않으므로, $\real$의 부분집합으로서 제1범주에 속한다. 그러나 칸토어 집합은 $\real$의 닫힌 부분집합으로서 완비거리공간이므로, 그 자체를 위상공간으로 보면 베르 범주정리에 의해 제2범주에 속한다.</td></tr>
+<tr><td class="pg" data-label="쪽">301</td><td data-label="위치">12.5절 도입</td><td class="wrong" data-label="잘못된 내용">$A$가 콤팩트이기 위한 필요충분조건은</td><td class="right" data-label="바른 내용">닫힌 집합 $A$가 콤팩트이기 위한 필요충분조건은</td></tr>
+<tr><td class="pg" data-label="쪽">304</td><td data-label="위치">예제 12.37 풀이</td><td class="wrong" data-label="잘못된 내용">12.17에 의하여</td><td class="right" data-label="바른 내용">예제 12.16에 의하여</td></tr>
+<tr><td class="pg" data-label="쪽">316</td><td data-label="위치">예제 13.21 풀이 (2)</td><td class="wrong" data-label="잘못된 내용">$\displaystyle\lim_{n\to\infty}\frac{d}{dx}f_n(x)=\lim_{n\to\infty}x^{n-1}\neq0=\frac{d}{dx}\lim_{n\to\infty}f_n(x)$</td><td class="right" data-label="바른 내용">$\frac{d}{dx}f_n(x)=x^{n-1}$이므로 $x=1$에서 $\displaystyle\lim_{n\to\infty}\frac{d}{dx}f_n(1)=\lim_{n\to\infty}1^{n-1}=1\neq0=\frac{d}{dx}\lim_{n\to\infty}f_n(x)\Big|_{x=1}$이다.</td></tr>
+<tr><td class="pg" data-label="쪽">316</td><td data-label="위치">참고 13.23</td><td class="wrong" data-label="잘못된 내용">치역이 거리공간인</td><td class="right" data-label="바른 내용">공역이 거리공간인</td></tr>
+<tr><td class="pg" data-label="쪽">322</td><td data-label="위치">해답 1-8 (b)</td><td class="wrong" data-label="잘못된 내용">$\chi_{A\cup B}(x)=1$</td><td class="right" data-label="바른 내용">$\chi_{A\cap B}(x)=1$</td></tr>
+<tr><td class="pg" data-label="쪽">325</td><td data-label="위치">해답 2-5</td><td class="wrong" data-label="잘못된 내용">$((x-r,x+r)-\{x\})\cap A=\emptyset$이 되어 $A'=\emptyset\,$이다.</td><td class="right" data-label="바른 내용">$\cdots$이 되어 $x\notin A'$이다.</td></tr>
+<tr><td class="pg" data-label="쪽">325</td><td data-label="위치">해답 2-5 끝</td><td class="wrong" data-label="잘못된 내용">$((x-l,x+l)-\{x\})\cap A=\emptyset$이 되어 $A'=\emptyset\,$이다.</td><td class="right" data-label="바른 내용">$\cdots$이 되어 $x\notin A'$이다. 따라서 어떤 점도 $A$의 극한점이 아니므로 $A'=\emptyset\,$이다.</td></tr>
+<tr><td class="pg" data-label="쪽">333</td><td data-label="위치">해답 4-4</td><td class="wrong" data-label="잘못된 내용">$\mathcal S=\{\{x\}|x\in X\}$</td><td class="right" data-label="바른 내용">$\mathcal B=\{\{x\}\mid x\in X\}$</td></tr>
+<tr><td class="pg" data-label="쪽">338</td><td data-label="위치">연습문제 5-18, 4행</td><td class="wrong" data-label="잘못된 내용">$X$의 열린 근방</td><td class="right" data-label="바른 내용">$x$의 열린 근방</td></tr>
+<tr><td class="pg" data-label="쪽">342</td><td data-label="위치">해답 6-14</td><td class="wrong" data-label="잘못된 내용">6-11과 유사하게</td><td class="right" data-label="바른 내용">6-13과 유사하게</td></tr>
+<tr><td class="pg" data-label="쪽">343</td><td data-label="위치">해답 7-4</td><td class="wrong" data-label="잘못된 내용">부분공간 $\mathcal B_n$도 제2가산공간이고, 따라서 Lindelof 집합이 되어</td><td class="right" data-label="바른 내용">부분공간 $B_n$도 제2가산공간이고, 따라서 린델뢰프 공간이 되어</td></tr>
+<tr><td class="pg" data-label="쪽">343</td><td data-label="위치">해답 7-4 끝</td><td class="wrong" data-label="잘못된 내용">$\mathcal B$의 가산 부분기저이다.</td><td class="right" data-label="바른 내용">$\mathcal B$의 가산인 부분집합으로서 기저가 된다.</td></tr>
+<tr><td class="pg" data-label="쪽">346</td><td data-label="위치">해답 8-4</td><td class="wrong" data-label="잘못된 내용">집합이이므로</td><td class="right" data-label="바른 내용">집합이므로</td></tr>
+<tr><td class="pg" data-label="쪽">347</td><td data-label="위치">해답 8-9</td><td class="wrong" data-label="잘못된 내용">$U\cap(\bigcap_{n=1}^n U_i)$</td><td class="right" data-label="바른 내용">$U\cap(\bigcap_{i=1}^n U_i)$</td></tr>
+<tr><td class="pg" data-label="쪽">348</td><td data-label="위치">연습문제 8-16, 3행</td><td class="wrong" data-label="잘못된 내용">$T_3$ 공간</td><td class="right" data-label="바른 내용">정칙 공간</td></tr>
+<tr><td class="pg" data-label="쪽">350</td><td data-label="위치">해답 9-13</td><td class="wrong" data-label="잘못된 내용">$A\subseteq(-m.m)$</td><td class="right" data-label="바른 내용">$A\subseteq(-m,m)$</td></tr>
+<tr><td class="pg" data-label="쪽">356</td><td data-label="위치">해답 10-24 다음에 추가</td><td class="wrong" data-label="잘못된 내용">—</td><td class="right" data-label="바른 내용">10-25 생략.</td></tr>
+<tr><td class="pg" data-label="쪽">359</td><td data-label="위치">해답 11-14</td><td class="wrong" data-label="잘못된 내용">부분공간 $\real$에서 닫힌 집합</td><td class="right" data-label="바른 내용">부분공간 $L$에서 닫힌 집합</td></tr>
+<tr><td class="pg" data-label="쪽">361</td><td data-label="위치">해답 11-18</td><td class="wrong" data-label="잘못된 내용">$(X_\alpha,\mathcal T)=(\naturalN,\mathcal D)$라 하자.</td><td class="right" data-label="바른 내용">임의의 $\alpha\in\real$에 대해 $(X_\alpha,\mathcal T_\alpha)=(\naturalN,\mathcal D)$라 하자.</td></tr>
+<tr><td class="pg" data-label="쪽">361</td><td data-label="위치">해답 11-20</td><td class="wrong" data-label="잘못된 내용">열린 부분집합들 중 극대원소</td><td class="right" data-label="바른 내용">연결 부분집합들 중 극대원소</td></tr>
+<tr><td class="pg" data-label="쪽">362</td><td data-label="위치">해답 12-5</td><td class="wrong" data-label="잘못된 내용">임의의 양수 $\epsilon$에 대해 $n_1$이 존재하여 $m&gt;n_1$이면 $|f_m(x)-f(x)|&lt;\frac{\epsilon}{2}$이므로</td><td class="right" data-label="바른 내용">$n&gt;n_0$일 때 모든 $x\in X$에 대해 $|f_n(x)-f_m(x)|&lt;\frac{\epsilon}{2}$에서 $m\to\infty$로 보내면 $|f_n(x)-f(x)|\leq\frac{\epsilon}{2}$이다. 따라서 $f$는 유계함수이고($|f(x)|\le\|f_n\|+\frac{\epsilon}{2}$), $n&gt;n_0$이면</td></tr>
+<tr><td class="pg" data-label="쪽">363</td><td data-label="위치">해답 12-6</td><td class="wrong" data-label="잘못된 내용">$d(A_0)&lt;\frac{1}{n_0}$</td><td class="right" data-label="바른 내용">$d(A_{n_0})&lt;\frac{1}{n_0}$</td></tr>
+<tr><td class="pg" data-label="쪽">363</td><td data-label="위치">해답 13-1</td><td class="wrong" data-label="잘못된 내용">모든 $x\in X$에 대하여</td><td class="right" data-label="바른 내용">모든 $x\in[a,b]$에 대하여</td></tr>
+<tr><td class="pg" data-label="쪽">364</td><td data-label="위치">해답 13-3</td><td class="wrong" data-label="잘못된 내용">$F(f)(x)=(f(b)-f(a))x+f(a)$</td><td class="right" data-label="바른 내용">$F(f)(x)=f\big(a+(b-a)x\big)$</td></tr>
+<tr><td class="pg" data-label="쪽">364</td><td data-label="위치">해답 13-4</td><td class="wrong" data-label="잘못된 내용">$\delta&gt;1$이면 $x=\frac{1}{\delta},y=\frac{1}{2\delta}$, $\cdots=\delta&gt;1$</td><td class="right" data-label="바른 내용">$\delta\geq1$이면 $x=\frac{1}{2\delta},y=\frac{1}{4\delta}$, $\cdots=2\delta&gt;1$</td></tr>
+<tr><td class="pg" data-label="쪽">364</td><td data-label="위치">해답 13-5</td><td class="wrong" data-label="잘못된 내용">$S_p=(p-\frac{\delta_p}{2},p+\frac{\delta_p}{2})$</td><td class="right" data-label="바른 내용">$S_p=B(p,\frac{\delta_p}{2})$</td></tr>
+<tr><td class="pg" data-label="쪽">364</td><td data-label="위치">해답 13-5</td><td class="wrong" data-label="잘못된 내용">$\delta=\min\{\delta_{p_1},\cdots,\delta_{p_m}\}$</td><td class="right" data-label="바른 내용">$\delta=\frac{1}{2}\min\{\delta_{p_1},\cdots,\delta_{p_m}\}$</td></tr>
+<tr><td class="pg" data-label="쪽">365</td><td data-label="위치">1997년 기출</td><td class="wrong" data-label="잘못된 내용">$U\subset Z$</td><td class="right" data-label="바른 내용">$U\subset\integer$</td></tr>
+<tr><td class="pg" data-label="쪽">365</td><td data-label="위치">2002년 기출</td><td class="wrong" data-label="잘못된 내용">$f:X\to Y$</td><td class="right" data-label="바른 내용">$f:X\to X$</td></tr>
+<tr><td class="pg" data-label="쪽">366</td><td data-label="위치">2005년 기출 ($W,X,Y,Z$)</td><td class="wrong" data-label="잘못된 내용">—</td><td class="right" data-label="바른 내용">두 조건 앞에 번호 (1), (2) 추가</td></tr>
+<tr><td class="pg" data-label="쪽">368</td><td data-label="위치">2009년 1차 기출</td><td class="wrong" data-label="잘못된 내용">$\mathcal T_2=\{R,\emptyset,\{0,1\}\}$</td><td class="right" data-label="바른 내용">$\mathcal T_2=\{\real,\emptyset,\{0,1\}\}$</td></tr>
+<tr><td class="pg" data-label="쪽">368</td><td data-label="위치">2009년 1차 기출, 선택지 (2)</td><td class="wrong" data-label="잘못된 내용">$A_2=\{0\}$</td><td class="right" data-label="바른 내용">$A_1=\{0\}$</td></tr>
+<tr><td class="pg" data-label="쪽">369</td><td data-label="위치">2010년 1차 기출, ㄷ</td><td class="wrong" data-label="잘못된 내용">$\displaystyle(\bigcup_{n=1}^\infty(A_n-B_n)$</td><td class="right" data-label="바른 내용">$\displaystyle\bigcup_{n=1}^\infty(A_n-B_n)$</td></tr>
+<tr><td class="pg" data-label="쪽">375</td><td data-label="위치">2013년 1차 기출</td><td class="wrong" data-label="잘못된 내용">$|x|$는 $X$의 절댓값</td><td class="right" data-label="바른 내용">$|x|$는 $x$의 절댓값</td></tr>
+<tr><td class="pg" data-label="쪽">375</td><td data-label="위치">2013년 2차 기출 ($S^n$)</td><td class="wrong" data-label="잘못된 내용">$\sqrt{x_1^2+x_2^2+\cdots,x_{n+1}^2}$</td><td class="right" data-label="바른 내용">$\sqrt{x_1^2+x_2^2+\cdots+x_{n+1}^2}$</td></tr>
+<tr><td class="pg" data-label="쪽">376</td><td data-label="위치">2013년 2차 기출 ($S^3/\!\sim$)</td><td class="wrong" data-label="잘못된 내용">$\iff w_1&gt;0,w_2&gt;0$</td><td class="right" data-label="바른 내용">$\iff (x_1,y_1,z_1,w_1)=(x_2,y_2,z_2,w_2)$ 또는 $w_1&gt;0,w_2&gt;0$</td></tr>
+<tr><td class="pg" data-label="쪽">379</td><td data-label="위치">2020년 1차 전공B</td><td class="wrong" data-label="잘못된 내용">$d(O,p)+d(O,Q)$</td><td class="right" data-label="바른 내용">$d(O,P)+d(O,Q)$</td></tr>
+          </tbody>
+        </table>
+        <p id="errata-empty" class="empty" hidden>찾는 항목이 없습니다.</p>
+      </div>
+      <p class="note">제5판(교우, 2015)을 가지고 계시면 <a href="../../topology-erratum-5.pdf" target="_blank">제5판 정오표(PDF)</a>를 보세요.</p>
     </div>
   </section>
 
@@ -95,6 +191,9 @@
   <div class="wrap"><hr class="rule" style="margin-bottom:18px">© 이석종 · <a href="../../index.html">sjlee2301.github.io</a></div>
 </footer>
 
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<script defer src="js/book.js"></script>
 <script defer src="../../assets/js/report.js"></script>
 </body>
 </html>
