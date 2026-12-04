@@ -40,7 +40,7 @@ author-site2/
     │   ├── index.html               저서 페이지: 소개·차례 / 정오표(48건) / 오류 신고 / 동영상 강의
     │   ├── js/book.js               수식 표시(KaTeX), 정오표 찾기, 신고 메일 버튼
     │   └── images/cover-2020.jpg
-    ├── vector-matrix-ai/            AI의 이해를 위한 벡터와 행렬 (준비 중)
+    ├── vector-matrix-ai/            AI와 함께하는 벡터와 행렬 (교우, 2027 출간 예정)
     │   ├── index.html               준비 중 안내와 응용문제 자료 내려받기
     │   └── files/data/*.xlsx        응용문제 행렬 엑셀 8개 (이 책의 문제 번호)
     ├── set-theory/
