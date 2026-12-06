@@ -75,6 +75,8 @@ a.book-card:hover { border-color: var(--gold); color: var(--text); }
 .mini-cover { aspect-ratio: 3 / 4; background: var(--slate-deep); border: 1px dashed var(--slate-line); display: grid; place-items: center; color: var(--muted); font-size: .7rem; text-align: center; }
 .book-card b { color: var(--gold); display: block; line-height: 1.35; font-size: .95rem; }
 .book-card b small { display: block; font-size: .78em; font-weight: 400; color: var(--text); white-space: nowrap; }
+/* 저서 카드 제목 앞 문구를 금색 띠로 강조 (예: AI와 함께하는) */
+.book-card b small.hl { display: block; width: fit-content; background: var(--gold); color: #2b2f36; font-weight: 700; padding: 1px 8px; border-radius: 4px; margin-bottom: 4px; letter-spacing: .02em; }
 .book-card span { font-size: .8rem; color: var(--muted); display: block; }
 .book-card .go { color: var(--white); margin-top: 4px; }
 @media (max-width: 900px) { .books-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
