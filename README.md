@@ -42,7 +42,8 @@ author-site2/
     │   └── images/cover-2020.jpg
     ├── vector-matrix-ai/            AI와 함께하는 벡터와 행렬 (교우, 2027 출간 예정)
     │   ├── index.html               준비 중 안내와 응용문제 자료 내려받기
-    │   └── files/data/*.xlsx        응용문제 행렬 엑셀 8개 (이 책의 문제 번호)
+    │   ├── files/data/*.xlsx        응용문제 행렬 엑셀 8개 (이 책의 문제 번호)
+    │   └── images/cover-2027.jpg    앞표지 (642×900)
     ├── set-theory/
     │   ├── index.html               저서 페이지: 정오표(판별 PDF) / 오류 신고 / 동영상 강의
     │   └── images/cover-4ed.jpg     집합과 논리 제4판(교우, 2023) 표지, 교보문고 상품 이미지
