@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#4f3b1c">  <!-- 브라우저 주소창·탭 막대 색 (머리 막대와 같은 짙은 갈색) -->
 <title>AI와 함께하는 벡터와 행렬 · 이석종</title>
 <meta name="description" content="이석종 『AI와 함께하는 벡터와 행렬』(준비 중): 응용문제 자료, 정오표, 오류 신고, 동영상 강의">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
 <link rel="stylesheet" href="../../assets/css/site.css">
 </head>
 <body>
@@ -91,14 +92,29 @@
 
   <section class="bsec" id="errata">
     <div class="wrap">
-      <h2>정오표 <span class="badge">준비 중</span></h2>
-      <p class="lead">책이 나온 뒤 찾은 오류를 이곳에 정리해 올리겠습니다. 오류를 발견하시면 아래 오류 신고 양식으로 알려 주세요.</p>
+      <h2>정오표 <span class="note" style="font-weight:400">— 2027년판</span></h2>
+      <p class="lead">지금까지 찾은 오류입니다(2026년 12월 17일 갱신). 오류를 발견하시면 아래 오류 신고 양식으로 알려 주세요.</p>
+      <div class="errata-tools">
+        <span class="count">전체 3건</span>
+        <a class="btn small ghost" href="../../2027-AI_matrix-erratum.pdf" target="_blank" rel="noopener">PDF 보기</a>
+        <a class="btn small ghost" href="../../2027-AI_matrix-erratum.pdf" download="2027-AI_matrix-erratum.pdf">PDF로 받기</a>
+      </div>
+      <div class="table-wrap">
+        <table class="errata">
+          <thead><tr><th scope="col">쪽</th><th scope="col">위치</th><th scope="col">잘못된 내용</th><th scope="col">바른 내용</th></tr></thead>
+          <tbody id="errata-body">
+<tr><td class="pg" data-label="쪽">166</td><td data-label="위치">문제 3 중 4군데</td><td class="wrong" data-label="잘못된 내용">$\mathbf{R}$</td><td class="right" data-label="바른 내용">$\mathbb{R}$</td></tr>
+<tr><td class="pg" data-label="쪽">289</td><td data-label="위치">문제 6 (2)</td><td class="wrong" data-label="잘못된 내용">$\mathbf{R}$</td><td class="right" data-label="바른 내용">$\mathbb{R}$</td></tr>
+<tr><td class="pg" data-label="쪽">290</td><td data-label="위치">문제 4 중 2군데</td><td class="wrong" data-label="잘못된 내용">$\mathbf{R}$</td><td class="right" data-label="바른 내용">$\mathbb{R}$</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
   <section class="bsec" id="report">
     <div class="wrap">
-      <h2>오류 신고 <span class="badge">준비 중</span></h2>
+      <h2>오류 신고</h2>
       <p class="lead">잘못된 곳을 찾으셨다면 오류 신고 양식으로 알려 주세요. 『AI와 함께하는 벡터와 행렬』이 미리 선택된 양식이 열리면 쪽·행·오류 내용을 적어 보내면 됩니다. 확인한 뒤 정오표에 싣고 다음 판에 반영하겠습니다.</p>
       <p><a class="btn report-btn" data-book="AI와 함께하는 벡터와 행렬" href="mailto:sjl@cbnu.ac.kr">오류 신고하기</a></p>
       <p class="note">보내기 전에 위 정오표에 이미 있는 항목인지 확인해 주세요.</p>
@@ -111,6 +127,8 @@
   <div class="wrap"><hr class="rule" style="margin-bottom:18px">© 이석종 · <a href="../../index.html">sjlee2301.github.io</a></div>
 </footer>
 
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.getElementById('errata'),{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})"></script>
 <script defer src="../../assets/js/report.js"></script>
 </body>
 </html>

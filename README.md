@@ -28,7 +28,8 @@ author-site2/
 ├── assets/js/report.js              집합과 논리·위상수학의 기초 페이지의 신고 메일 버튼, 양식 복사, 탭 표시
 ├── .nojekyll
 ├── error-report.pdf                 교재 오류 신고 안내(첫 화면 '교재 오류 신고' 링크)
-├── matrix-erratum.pdf               정오표: 벡터와 행렬 (2020)
+├── 2020-matrix-erratum.pdf          정오표: 벡터와 행렬 (2020), 2026.12.17 갱신판 (책 페이지가 이 파일에 연결, 예전 matrix-erratum.pdf를 대신함)
+├── 2027-AI_matrix-erratum.pdf       정오표: AI와 함께하는 벡터와 행렬 (2027), 책 페이지가 이 파일에 연결
 ├── set-theory-erratum-3.pdf         정오표: 집합과 논리 제3판
 ├── set-theory-erratum-4.pdf         정오표: 집합과 논리 제4판
 ├── topology-erratum-5.pdf           정오표: 위상수학의 기초 제5판

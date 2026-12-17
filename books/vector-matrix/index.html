@@ -74,44 +74,56 @@
   <section class="bsec" id="errata">
     <div class="wrap">
       <h2>정오표 <span class="note" style="font-weight:400">— 2020년판</span></h2>
-      <p class="lead">지금까지 찾은 오류입니다. </p>
+      <p class="lead">지금까지 찾은 오류입니다(2026년 12월 17일 갱신). 찾기 창에 쪽 번호를 넣으면 그 쪽 항목만, <b>2026.12.17</b>을 넣으면 이번에 새로 추가된 항목만 보입니다.</p>
       <div class="errata-tools">
-        <label class="search"><span class="visually-hidden">쪽 번호나 낱말로 찾기</span>
-          <input id="errata-filter" type="search" placeholder="쪽 번호나 낱말로 찾기 (예: 205)" autocomplete="off"></label>
+        <label class="search"><span class="visually-hidden">쪽 번호, 낱말, 날짜로 정오표 찾기</span>
+          <input id="errata-filter" type="search" placeholder="쪽·낱말·날짜로 찾기 (예: 142)" autocomplete="off"></label>
         <span id="errata-count" class="count" aria-live="polite"></span>
-        <a class="btn small ghost" href="../../matrix-erratum.pdf" download>PDF로 받기</a>
+        <a class="btn small ghost" href="../../2020-matrix-erratum.pdf" target="_blank" rel="noopener">PDF 보기</a>
+        <a class="btn small ghost" href="../../2020-matrix-erratum.pdf" download="2020-matrix-erratum.pdf">PDF로 받기</a>
       </div>
       <div class="table-wrap">
         <table class="errata">
           <thead><tr><th scope="col">쪽</th><th scope="col">위치</th><th scope="col">잘못된 내용</th><th scope="col">바른 내용</th></tr></thead>
           <tbody id="errata-body">
 <tr><td class="pg" data-label="쪽">12</td><td data-label="위치"></td><td class="wrong" data-label="잘못된 내용">—</td><td class="right" data-label="바른 내용">증명 부분에서 항번호 (5)와 (7)의 내용을 바꿀 것</td></tr>
+<tr><td class="pg" data-label="쪽">12</td><td data-label="위치">예제 1.6 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">$-B$을 구하여라</td><td class="right" data-label="바른 내용">$-B$를 구하여라</td></tr>
 <tr><td class="pg" data-label="쪽">20</td><td data-label="위치">1행</td><td class="wrong" data-label="잘못된 내용">주문하자</td><td class="right" data-label="바른 내용">주문하고자</td></tr>
 <tr><td class="pg" data-label="쪽">27</td><td data-label="위치">교대행렬 정의 아래 설명 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">임의에 $ij$에 대하여</td><td class="right" data-label="바른 내용">임의의 $i, j$에 대하여</td></tr>
 <tr><td class="pg" data-label="쪽">28</td><td data-label="위치">마지막 행렬의 1행 성분</td><td class="wrong" data-label="잘못된 내용">$ 0 \ 2 \ 3 $</td><td class="right" data-label="바른 내용">$ 0 \ 2 \ -3$</td></tr>
 <tr><td class="pg" data-label="쪽">28</td><td data-label="위치">마지막 행렬의 2행 성분</td><td class="wrong" data-label="잘못된 내용">$ -2 \ 0 \ 6 $</td><td class="right" data-label="바른 내용">$ -2 \ 0 \ -6$</td></tr>
-<tr><td class="pg" data-label="쪽">29</td><td data-label="위치">첫째 행렬의 1행 성분</td><td class="wrong" data-label="잘못된 내용">$ 0 \ 1 $</td><td class="right" data-label="바른 내용">$ 0 \ -3$</td></tr>
+<tr><td class="pg" data-label="쪽">29</td><td data-label="위치">첫째 행렬의 1행 성분</td><td class="wrong" data-label="잘못된 내용">$ 0 \ 1 $</td><td class="right" data-label="바른 내용">$ 0 \ 3$</td></tr>
 <tr><td class="pg" data-label="쪽">40</td><td data-label="위치">문제 15</td><td class="wrong" data-label="잘못된 내용">$ AA^t $</td><td class="right" data-label="바른 내용">$ AA^\intercal$</td></tr>
 <tr><td class="pg" data-label="쪽">41</td><td data-label="위치">문제 19 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">가능한한</td><td class="right" data-label="바른 내용">가능한 한</td></tr>
 <tr><td class="pg" data-label="쪽">45</td><td data-label="위치">4행 중</td><td class="wrong" data-label="잘못된 내용">$ (-7)\cdot 5\cdot (-3) $</td><td class="right" data-label="바른 내용">$ (-7)\cdot 5\cdot 3 $</td></tr>
 <tr><td class="pg" data-label="쪽">47</td><td data-label="위치">부호함수의 성질 (1) <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$\mathrm{sgn}(\sigma)=1 $</td><td class="right" data-label="바른 내용">$ \mathrm{sgn}(1)=1$</td></tr>
 <tr><td class="pg" data-label="쪽">54</td><td data-label="위치">풀이 (2) 중</td><td class="wrong" data-label="잘못된 내용">$ | B |=1 $</td><td class="right" data-label="바른 내용">$ |B|=-1$</td></tr>
 <tr><td class="pg" data-label="쪽">54</td><td data-label="위치">풀이 (2) 중 행렬식의 1행 성분</td><td class="wrong" data-label="잘못된 내용">$1 \ \ 2\ -1 $</td><td class="right" data-label="바른 내용">$ -1\ \ 2 \ -1$</td></tr>
+<tr><td class="pg" data-label="쪽">54</td><td data-label="위치">풀이 (2) 중 행렬식의 값 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$=-1$</td><td class="right" data-label="바른 내용">$=1$</td></tr>
 <tr><td class="pg" data-label="쪽">66</td><td data-label="위치">암호 예</td><td class="wrong" data-label="잘못된 내용">이 메지지를</td><td class="right" data-label="바른 내용">이 메시지를</td></tr>
 <tr><td class="pg" data-label="쪽">72</td><td data-label="위치">행렬 $B$의 성분 중 2번째 성분</td><td class="wrong" data-label="잘못된 내용">$b_1 $</td><td class="right" data-label="바른 내용">$ b_2$</td></tr>
 <tr><td class="pg" data-label="쪽">73</td><td data-label="위치">마지막 행렬 성분 중 2번째 성분</td><td class="wrong" data-label="잘못된 내용">$b_1 $</td><td class="right" data-label="바른 내용">$ b_2$</td></tr>
+<tr><td class="pg" data-label="쪽">73</td><td data-label="위치">동차 선형시스템 정의 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">$AX=O$을</td><td class="right" data-label="바른 내용">$AX=O$를</td></tr>
+<tr><td class="pg" data-label="쪽">74</td><td data-label="위치">정리 3.3 (2) <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">$X=O$이 유일한 해이다</td><td class="right" data-label="바른 내용">$X=O$가 유일한 해이다</td></tr>
 <tr><td class="pg" data-label="쪽">78</td><td data-label="위치">첫번째 행렬 성분 중</td><td class="wrong" data-label="잘못된 내용">$b_n $</td><td class="right" data-label="바른 내용">$ b_m$</td></tr>
 <tr><td class="pg" data-label="쪽">93</td><td data-label="위치">벡터의 합 정의 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$\Delta PQS'$의 빗변</td><td class="right" data-label="바른 내용">$\Delta PQS'$의 변</td></tr>
+<tr><td class="pg" data-label="쪽">93</td><td data-label="위치">벡터의 합 정의 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">벡터 $\overrightarrow{RS}$을</td><td class="right" data-label="바른 내용">벡터 $\overrightarrow{RS}$를</td></tr>
 <tr><td class="pg" data-label="쪽">105</td><td data-label="위치">예제 풀이 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">마지막 줄: $\theta=\cos^{-1}(1/\sqrt{3}) $</td><td class="right" data-label="바른 내용">$ \theta=\cos^{-1}(1/\sqrt{3})\thickapprox 54^\circ 44'$</td></tr>
 <tr><td class="pg" data-label="쪽">109</td><td data-label="위치">밑에서 6행</td><td class="wrong" data-label="잘못된 내용">$ u_2^3 $</td><td class="right" data-label="바른 내용">$ u_3^2 $</td></tr>
 <tr><td class="pg" data-label="쪽">109</td><td data-label="위치">$\mathbb{R}^4$의 두 벡터 사잇각 예 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$\cos^{-1}\frac{37}{\sqrt{41}\sqrt{106}} $</td><td class="right" data-label="바른 내용">$ \cos^{-1}\frac{37}{\sqrt{41}\sqrt{105}}$</td></tr>
 <tr><td class="pg" data-label="쪽">120</td><td data-label="위치">연습문제 9</td><td class="wrong" data-label="잘못된 내용">$-{\norm{{\overrightarrow{OP}}}}\,{\norm{{\overrightarrow{OQ}}}}\cos\theta $</td><td class="right" data-label="바른 내용">$ -2{\norm{{\overrightarrow{OP}}}}\,{\norm{{\overrightarrow{OQ}}}}\cos\theta$</td></tr>
+<tr><td class="pg" data-label="쪽">122</td><td data-label="위치">벡터공간 정의 (3) <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">$\mathbf{u}+\mathbf{0}=\mathbf{u}$이 되는</td><td class="right" data-label="바른 내용">$\mathbf{u}+\mathbf{0}=\mathbf{u}$가 되는</td></tr>
 <tr><td class="pg" data-label="쪽">127</td><td data-label="위치">1행</td><td class="wrong" data-label="잘못된 내용">$+ 0 x^n $</td><td class="right" data-label="바른 내용">$ + 0 x^m$</td></tr>
 <tr><td class="pg" data-label="쪽">130</td><td data-label="위치">부분공간 절 첫 문장 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">선형시스템의 해를 구하면</td><td class="right" data-label="바른 내용">동차 선형시스템의 해집합은</td></tr>
 <tr><td class="pg" data-label="쪽">130</td><td data-label="위치">부분공간 판정 정리 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$V$의 부분집합 $W$가</td><td class="right" data-label="바른 내용">$V$의 공집합이 아닌 부분집합 $W$가</td></tr>
+<tr><td class="pg" data-label="쪽">131</td><td data-label="위치">예 5.15와 예 5.16 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">영벡터 $\mathbf{0}$를</td><td class="right" data-label="바른 내용">영벡터 $\mathbf{0}$을 (2곳)</td></tr>
 <tr><td class="pg" data-label="쪽">133</td><td data-label="위치">행렬 $X$ 성분</td><td class="wrong" data-label="잘못된 내용">$b_1, b_2, b_m $</td><td class="right" data-label="바른 내용">$ x_1, x_2, x_n$</td></tr>
+<tr><td class="pg" data-label="쪽">137</td><td data-label="위치">일차종속 정의 아래 설명 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">한 개의 벡터가 나머지 벡터로</td><td class="right" data-label="바른 내용">한 개의 벡터를 나머지 벡터로</td></tr>
+<tr><td class="pg" data-label="쪽">139</td><td data-label="위치">예제 5.34 풀이 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">$\beta+\gamma=0$를</td><td class="right" data-label="바른 내용">$\beta+\gamma=0$을</td></tr>
 <tr><td class="pg" data-label="쪽">139</td><td data-label="위치">예 5.35 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">세 위치벡터는 같은 평면상에</td><td class="right" data-label="바른 내용">세 위치벡터는 원점을 지나는 같은 평면 위에</td></tr>
 <tr><td class="pg" data-label="쪽">142</td><td data-label="위치">실수 벡터공간의 차원 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$1$을 기저로</td><td class="right" data-label="바른 내용">$\{1\}$을 기저로</td></tr>
+<tr><td class="pg" data-label="쪽">142</td><td data-label="위치">예제 5.38 아래 설명 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">예제 5.37과</td><td class="right" data-label="바른 내용">예 5.37과</td></tr>
+<tr><td class="pg" data-label="쪽">142</td><td data-label="위치">예제 5.42 풀이 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">$\R^n$은 기저이다</td><td class="right" data-label="바른 내용">$\R^n$의 기저이다</td></tr>
 <tr><td class="pg" data-label="쪽">143</td><td data-label="위치">정의 3행</td><td class="wrong" data-label="잘못된 내용">$\alpha_1\bold{v}_1 + \alpha\bold{v}_2 + \cdots $</td><td class="right" data-label="바른 내용">$ \alpha_1\bold{v}_1 + \alpha_2\bold{v}_2 + \cdots $</td></tr>
 <tr><td class="pg" data-label="쪽">144</td><td data-label="위치">2행</td><td class="wrong" data-label="잘못된 내용">$3(1,0)+2(0,1) $</td><td class="right" data-label="바른 내용">$ 3(1,1)+ 2(1,-1) $ 하며</td></tr>
 <tr><td class="pg" data-label="쪽">145</td><td data-label="위치">행렬을 이용한 좌표 예제 풀이 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">기저 벡터들의 크기가 1이 되도록 상수배를 한다.</td><td class="right" data-label="바른 내용">기저 벡터들을 각각 크기의 제곱인 $2$로 나눈다.</td></tr>
@@ -119,8 +131,12 @@
 <tr><td class="pg" data-label="쪽">160</td><td data-label="위치">정리 증명 끝 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">이 식은 모두 $\mathbf{x}\in V$에 대해</td><td class="right" data-label="바른 내용">이 식은 모든 $\mathbf{x}\in V$에 대해</td></tr>
 <tr><td class="pg" data-label="쪽">162</td><td data-label="위치">마지막 행</td><td class="wrong" data-label="잘못된 내용">하면</td><td class="right" data-label="바른 내용">하며</td></tr>
 <tr><td class="pg" data-label="쪽">165</td><td data-label="위치">밑에서 2행</td><td class="wrong" data-label="잘못된 내용">$ 3x+ 4y $</td><td class="right" data-label="바른 내용">$ 3x - 4y$</td></tr>
+<tr><td class="pg" data-label="쪽">167</td><td data-label="위치">예제 6.20 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">예제 6.7에서 살펴본</td><td class="right" data-label="바른 내용">예 6.7에서 살펴본</td></tr>
+<tr><td class="pg" data-label="쪽">174</td><td data-label="위치">예제 7.5 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">원점을 회전축으로 해서</td><td class="right" data-label="바른 내용">원점을 중심으로 해서</td></tr>
 <tr><td class="pg" data-label="쪽">175</td><td data-label="위치">예제 7.7 풀이 끝에 추가 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">—</td><td class="right" data-label="바른 내용">(추가) 또한 $z$축 위의 영이 아닌 벡터들은 정사영하면 영벡터가 되므로 고유값 $0$에 대한 고유벡터이다.</td></tr>
+<tr><td class="pg" data-label="쪽">200</td><td data-label="위치">8.1절 $\lambda=4$에 대한 고유벡터 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">$\Omega\mathbf{x}=4\mathbf{x}$을</td><td class="right" data-label="바른 내용">$\Omega\mathbf{x}=4\mathbf{x}$를</td></tr>
 <tr><td class="pg" data-label="쪽">201</td><td data-label="위치">마지막 행</td><td class="wrong" data-label="잘못된 내용">0인 아닌</td><td class="right" data-label="바른 내용">0이 아닌</td></tr>
+<tr><td class="pg" data-label="쪽">203</td><td data-label="위치">$\lambda=17$에 대한 고유벡터 <span class="badge">2026.12.17 추가</span></td><td class="wrong" data-label="잘못된 내용">$\Omega\mathbf{x}=17\mathbf{x}$을</td><td class="right" data-label="바른 내용">$\Omega\mathbf{x}=17\mathbf{x}$를</td></tr>
 <tr><td class="pg" data-label="쪽">205</td><td data-label="위치">(2) $\lambda=0$에 대한 고유벡터 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$a(1,0,1)^\intercal $</td><td class="right" data-label="바른 내용">$ a(1,0,1)^\intercal+b(0,1,0)^\intercal$ ($a, b$는 동시에 $0$이 아닌 실수)</td></tr>
 <tr><td class="pg" data-label="쪽">205∼206</td><td data-label="위치">(4)∼(5) 단계 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">$\mathbf{v}_2=A\mathbf{u}_2=\mathbf{0}$을 정규화한 것처럼 처리, $V$의 2열과 $V^\intercal$의 2행이 $(0,\ 0)$</td><td class="right" data-label="바른 내용">$\mathbf{v}_2=A\mathbf{u}_2=\mathbf{0}$은 정규화할 수 없으므로 고유값 $0$에 대한 $AA^\intercal$의 단위 고유벡터 $\mathbf{v}_2=(\frac{\sqrt{2}}{2},-\frac{\sqrt{2}}{2})^\intercal$를 직접 구한다. $V$의 2열과 $V^\intercal$의 2행(5번의 $V^\intercal$ 포함)은 $(\frac{\sqrt{2}}{2},\ -\frac{\sqrt{2}}{2})$ (좌표 계산 결과는 같다)</td></tr>
 <tr><td class="pg" data-label="쪽">207</td><td data-label="위치">1번 항목 <span class="badge">추가 보고</span></td><td class="wrong" data-label="잘못된 내용">64차 차원의</td><td class="right" data-label="바른 내용">64차원의</td></tr>
