@@ -62,6 +62,12 @@ hr.rule { border: 0; border-top: 1px solid var(--slate-line); margin: 0; }
 .group a + a::before { content: ""; }
 .group .sep { color: var(--muted); margin-right: .35em; }
 .group.wide { grid-column: 1 / -1; }
+.report-pick { margin-top: .5em; }
+.report-pick summary { display: inline-block; cursor: pointer; color: var(--gold); font-weight: 700; list-style: none; }
+.report-pick summary::-webkit-details-marker { display: none; }
+.report-pick summary::after { content: " ▾"; font-size: .85em; }
+.report-pick[open] summary::after { content: " ▴"; }
+.report-pick p { margin-top: .35em; padding: 8px 12px; border-left: 3px solid var(--gold); background: rgba(0,0,0,.12); border-radius: 4px; }
 
 /* 홈: 저서 카드 */
 .books-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
