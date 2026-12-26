@@ -49,8 +49,8 @@ author-site2/
     │   ├── index.html               저서 페이지: 정오표(판별 PDF) / 오류 신고 / 동영상 강의
     │   └── images/cover-4ed.jpg     집합과 논리 제4판(교우, 2023) 표지, 교보문고 상품 이미지
     ├── set-theory-solutions/
-    │   ├── index.html               집합과 논리 문제 해설(교우, 2027년 1월 출간 예정): 소개 / 정오표 / 오류 신고
-    │   └── images/cover.jpg         임시 표지: run-all-exercises.pdf 첫 쪽(속표지), 실제 표지가 나오면 바꿈
+    │   ├── index.html               집합과 논리 문제 해설(교우, 2027년 1월 출간 예정): 소개 / 정오표 / 오류 신고 / 도서 구매
+    │   └── images/cover.jpg         표지, 교보문고 eBook 상품 이미지
     └── topology/
         ├── index.html               저서 페이지: 정오표(판별 PDF) / 오류 신고 / 동영상 강의
         └── images/cover-6ed.jpg, cover-6ed.pdf  위상수학의 기초 제6판(교우, 2022) 표지(저자 제공 PDF와 웹용 JPG)
